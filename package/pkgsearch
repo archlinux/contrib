@@ -54,7 +54,7 @@ while true; do
         -f) shift; filter+=("${1,,}");;
         -o) out_of_date="Flagged";;
         -n) name=".pkgname";;
-        -h) help;;
+        -h) help; exit;;
         "") break;;
     esac
     shift
